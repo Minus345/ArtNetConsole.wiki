@@ -13,3 +13,23 @@ This looks like this:
   `- "[yaml file]"`  
 
 # Fixture Profile
+
+## Properties
+
+* name
+* channel
+
+## Parameters:
+
+* red:[number]
+* green:[number]
+* blue:[number]
+* white
+* dimmer
+* shutter
+* pan
+* panfein
+* tilt
+* tiltfein
+* strobo
+* custom
