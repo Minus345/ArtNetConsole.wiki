@@ -24,7 +24,7 @@ This looks like this:
 * red:[number]
 * green:[number]
 * blue:[number]
-* white
+* white:[bumber]
 * dimmer
 * shutter
 * pan
@@ -32,4 +32,5 @@ This looks like this:
 * tilt
 * tiltfein
 * strobo
+* gobo[number]
 * custom
