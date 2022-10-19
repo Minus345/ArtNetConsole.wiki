@@ -18,6 +18,8 @@ This looks like this:
 
 * name
 * channel
+* rgbmatrix
+* gobo
 
 ## Parameters:
 
