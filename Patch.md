@@ -35,4 +35,7 @@ This looks like this:
 * tiltfein
 * strobo
 * gobo[number]
+* prisma
+* fokus
+* colorwheel
 * custom
